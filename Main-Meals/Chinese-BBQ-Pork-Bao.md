@@ -36,5 +36,8 @@
 
 5. After the dough has risen, separate it into 16 equal pieces. Shape each piece into a small circle, where the center is slightly thicker than the edges. Fill each with meat filling, and crimp them closed, making sure they're tightly sealed. Lay them out seam side down on baking sheets lined with parchment paper, and let rise for another hour.
 
-6. Preheat the oven to 400 degrees F (200 C). Brush the egg wash, sprinkle with sesame seeds (if using). Put them in the oven and immediately turn the oven down from 400 to 350 degrees F (about 175 C). Bake for 25 min, or until golden brown.
+6. Preheat the oven to 400°F (200°C). Brush the egg wash, sprinkle with sesame seeds (if using). Put them in the oven and immediately turn the oven down from 400°F to 350°F (about 175°C). Bake for 25 min, or until golden brown.
 
+
+## Source
+<https://thewoksoflife.com/chinese-bbq-pork-cha-siu/>
