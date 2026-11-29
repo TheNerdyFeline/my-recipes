@@ -1,12 +1,12 @@
 # Macaroni & White Cheese Sauce – Mom’s recipe from Betty Crocker
 
-* 1 to 1 1⁄2 cups uncooked elbow macaroni or rigatoni
-* 1⁄4 cup butter or margarine
+* 1 to 1 1/2 cups uncooked elbow macaroni or rigatoni
+* 1/4 cup butter or margarine
 * 1 small onion, shopped (about 1⁄4 cup)
-* 1⁄2 teaspoon salt
-* 1⁄4 teaspoon pepper
-* 1⁄4 cup all purpose flour
-* 1 3⁄4 cup milk
+* 1/2 teaspoon salt
+* 1/4 teaspoon pepper
+* 1/4 cup all purpose flour
+* 1 3/4 cup milk
 * 8 oz process sharp American, process American cheese loaf or spread (I use Velveeta, cubed)
 * Breadcrumbs
 

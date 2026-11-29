@@ -7,14 +7,14 @@ Filling
 * 1 cup milk 
 * 2 eggs
 * 1/2 cup sugar
-* 1⁄2 teaspoon nutmeg
-* 1⁄2 teaspoon cinnamon
+* 1/2 teaspoon nutmeg
+* 1/2 teaspoon cinnamon
 * 6 Tbsp Unsalted Butter (3/4 Stick)
 
 Topping
-* 3⁄4 cup slightly crushed cornflakes
-* 1⁄2 cup brown sugar
-* 1⁄2 cup chopped pecans
+* 3/4 cup slightly crushed cornflakes
+* 1/2 cup brown sugar
+* 1/2 cup chopped pecans
 * 4 Tbsp Unsalted Butter (1/2 Stick)
 
 1. Mix together all ingredients for filling and bake for 20 minutes at 400°F degrees uncovered. (This is baking time from room temperature. May take longer if refrigerated.)
