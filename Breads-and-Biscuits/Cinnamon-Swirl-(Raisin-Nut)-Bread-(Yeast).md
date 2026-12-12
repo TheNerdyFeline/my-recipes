@@ -7,20 +7,20 @@ Makes 2 loaves.
 ### Dough
 - 6 cups flour (divided)
 - 1 package yeast
-- 2¼ cups milk, heated to the temperature on the yeast packet (between 110–120°F)
-- 1 tablespoon shortening (melted on top of the warmed milk)
+- 2 1/4 cups milk, heated to the temperature on the yeast packet (between 110–120°F)
+- 1 tablespoon shortening or butter (melted on top of the warmed milk)
 - 2 tablespoons sugar
 
 #### Optional add-ins
-- 1½–2 cups raisins (optionally soaked in hot water, juice or rum for about 5 minutes and drained)
+- 1 1/2 – 2 cups raisins (optionally soaked in hot water, juice or rum for about 5 minutes and drained)
 - 1 cup whole nuts (pecans work well)
 
 ### Swirl topping
 *For 2 loaves; sprinkle on the rolled-out dough.*
-- ½ cup sugar
+- 1/2 cup sugar
 - 1 tablespoon cinnamon
-- ¼–⅓ cup chopped nuts (optional)
-- 1½ teaspoons water (optional)
+-1/4 – 1/3 cup chopped nuts (optional)
+- 1 1/2 teaspoons water (optional)
 
 ## Instructions
 
